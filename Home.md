@@ -6,3 +6,4 @@ Feb 27 discussion:
 * Leo -> Controls
 * We will work on our own schedules and reconvene after spring break
 ---
+Leo (03/13): Hey guys! Just to keep the code organized, I suggest we work on different branches then merge them at the end. Does that work?
